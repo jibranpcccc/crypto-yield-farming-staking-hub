@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-yield-farming-staking-alpha-hub-discord-17",
+    "title": "Aave Community Discord",
+    "platform": "Discord",
+    "category": "Lending & Flash Loans",
+    "memberCount": "62,000+ members",
+    "description": "Developer and governance channels for Aave protocol improvements, risk parameters, and GHO stablecoin.",
+    "joinUrl": "https://discord.gg/aave",
+    "tags": [
+      "aave",
+      "lending",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "defi-yield-farming-staking-alpha-hub-discord-16",
     "title": "Uniswap Official Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -909,23 +927,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "defi-yield-farming-staking-alpha-hub-discord-17",
-    "title": "Aave Community Discord",
-    "platform": "Discord",
-    "category": "Lending & Flash Loans",
-    "memberCount": "62,000+ members",
-    "description": "Developer and governance channels for Aave protocol improvements, risk parameters, and GHO stablecoin.",
-    "joinUrl": "https://discord.gg/aave",
-    "tags": [
-      "aave",
-      "lending",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-yield-farming-staking-alpha-hub-discord-18",
