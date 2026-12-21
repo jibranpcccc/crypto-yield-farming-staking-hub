@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-yield-farming-staking-alpha-hub-discord-20",
+    "title": "Ethereum Official Discord",
+    "platform": "Discord",
+    "category": "Ethereum Core",
+    "memberCount": "220,000+ members",
+    "description": "All-core-devs discussion, execution client engineering, and research consensus channels.",
+    "joinUrl": "https://discord.gg/ethereum",
+    "tags": [
+      "ethereum",
+      "core",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "defi-yield-farming-staking-alpha-hub-discord-19",
     "title": "Lido Finance Governance Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -963,23 +981,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "defi-yield-farming-staking-alpha-hub-discord-20",
-    "title": "Ethereum Official Discord",
-    "platform": "Discord",
-    "category": "Ethereum Core",
-    "memberCount": "220,000+ members",
-    "description": "All-core-devs discussion, execution client engineering, and research consensus channels.",
-    "joinUrl": "https://discord.gg/ethereum",
-    "tags": [
-      "ethereum",
-      "core",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-yield-farming-staking-alpha-hub-discord-21",
