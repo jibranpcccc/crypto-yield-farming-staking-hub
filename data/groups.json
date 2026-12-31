@@ -1,5 +1,23 @@
 [
   {
+    "id": "defi-yield-farming-staking-alpha-hub-telegram-25",
+    "title": "Ethereum Research Broadcast",
+    "platform": "Telegram",
+    "category": "Ethereum R&D",
+    "memberCount": "68,000+ members",
+    "description": "Technical summaries of proto-danksharding, MEV burn, and state statelessness research.",
+    "joinUrl": "https://t.me/eth",
+    "tags": [
+      "ethereum",
+      "research",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "defi-yield-farming-staking-alpha-hub-telegram-24",
     "title": "DeFi Farmers Broadcast",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1053,23 +1071,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "defi-yield-farming-staking-alpha-hub-telegram-25",
-    "title": "Ethereum Research Broadcast",
-    "platform": "Telegram",
-    "category": "Ethereum R&D",
-    "memberCount": "68,000+ members",
-    "description": "Technical summaries of proto-danksharding, MEV burn, and state statelessness research.",
-    "joinUrl": "https://t.me/eth",
-    "tags": [
-      "ethereum",
-      "research",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "defi-yield-farming-staking-alpha-hub-telegram-26",
